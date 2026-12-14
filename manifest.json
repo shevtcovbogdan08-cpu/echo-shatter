@@ -1,6 +1,7 @@
 {
   "name": "Echo Shatter",
   "short_name": "Echo Shatter",
+  "description": "Разрушай неоновые башни чёрной дырой и голосом",
   "start_url": "/echo-shatter/",
   "display": "fullscreen",
   "orientation": "portrait",
@@ -9,9 +10,21 @@
   "icons": [
     {
       "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
