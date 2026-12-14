@@ -1,0 +1,17 @@
+{
+  "name": "Echo Shatter",
+  "short_name": "Echo Shatter",
+  "start_url": "/echo-shatter/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#050507",
+  "theme_color": "#050507",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
